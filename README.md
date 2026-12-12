@@ -10,9 +10,6 @@ CPU; an NVIDIA, AMD or Intel graphics card can make it faster (see Setup).
 
 --extra note from creator This Uses Ai code and has been tested and improved throughout the months if this bothers You then it is perfectly okay not to use this project but it is a alternative to rvc Which Isn’t editable with anything it generates and this Mainly works via Whisper and other tools which aims For quality AND speed
 
-
-For autotuning Use Tunelab Q for diffsingers (not working since i'm in middle of making a tune lab exporter for this ermmm)
-
 ## Features
 
 - **Whisper Transcription**: Uses OpenAI Whisper for audio transcription with word-level timestamps.
