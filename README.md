@@ -3,7 +3,7 @@
 Turns a sung vocal recording into notes for OpenUTAU / DiffSinger: a `.ust`, and a ready-to-render
 OpenUTAU project (`.ustx`) that copies the singer's timing **and** pitch curve.
 
-This also generates tlpx Files which are editable 
+This also generates tlpx Files which are editable (for tunelab q)
 
 This is V12 of https://github.com/Bro77XP/VocalsToUst (what is new: the release notes there). Runs on the
 CPU; an NVIDIA, AMD or Intel graphics card can make it faster (see Setup).
