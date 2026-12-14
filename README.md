@@ -8,6 +8,8 @@ This also generates tlpx Files which are editable (for tunelab q)
 This is V12 of https://github.com/Bro77XP/VocalsToUst (what is new: the release notes there). Runs on the
 CPU; an NVIDIA, AMD or Intel graphics card can make it faster (see Setup).
 
+https://youtu.be/Yisv4RoXwUk
+
 --extra note from creator This Uses Ai code and has been tested and improved throughout the months if this bothers You then it is perfectly okay not to use this project but it is a alternative to rvc Which Isn’t editable with anything it generates and this Mainly works via Whisper and other tools which aims For quality AND speed
 
 --Please be respectful to others (especially artists) and do not fear bait as this is a tool made for bulk covers and replacement/Alt to rvc
