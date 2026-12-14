@@ -10,6 +10,8 @@ CPU; an NVIDIA, AMD or Intel graphics card can make it faster (see Setup).
 
 --extra note from creator This Uses Ai code and has been tested and improved throughout the months if this bothers You then it is perfectly okay not to use this project but it is a alternative to rvc Which Isn’t editable with anything it generates and this Mainly works via Whisper and other tools which aims For quality AND speed
 
+--Please be respectful to others and do not fear bait as this is a tool made for bulk covers and replacement/Alt to rvc
+
 ## Features
 
 - **Whisper Transcription**: Uses OpenAI Whisper for audio transcription with word-level timestamps.
