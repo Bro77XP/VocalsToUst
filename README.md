@@ -8,7 +8,7 @@ This also generates tlpx Files which are editable (for tunelab q)
 This is V12 of https://github.com/Bro77XP/VocalsToUst (what is new: the release notes there). Runs on the
 CPU; an NVIDIA, AMD or Intel graphics card can make it faster (see Setup).
 
-[![Watch the video preview on YouTube](https://img.youtube.com/vi/Yisv4RoXwUk/hqdefault.jpg)](https://www.youtube.com/watch?v=Yisv4RoXwUk)
+[![Video preview](https://img.youtube.com/vi/Yisv4RoXwUk/maxresdefault.jpg)](https://youtu.be/Yisv4RoXwUk)
 
 --extra note from creator This Uses Ai code and has been tested and improved throughout the months if this bothers You then it is perfectly okay not to use this project but it is a alternative to rvc Which Isn’t editable with anything it generates and this Mainly works via Whisper and other tools which aims For quality AND speed
 
@@ -426,4 +426,4 @@ TuneLab Q and the DiffSinger voices are separate programs and voicebanks with th
 
  you may have to change ... to the user path to Something like C:\Users\YOUR USER NAME\Downloads\More_ethical_singing_for_Ai_Vtubers--Openutau\teststuff proby
  you Just would need to replace ... With your actual personal computer username like
- C:\Users\musiclover1092\Downloads\More_ethical_singing_for_Ai_Vtubers--Openutau\teststuff proby
+ C:\Users\musiclover1092\Downloads\More_ethical_singing_for_Ai_Vtubers--Openutau\teststuff proby
