@@ -1,0 +1,23 @@
+# The register covers are sung in (--voice-range on the command line overrides this for one run).
+#
+#   default: vocals   as the original vocals - the cover sings where the singer sang;
+#                     only octave flips inside phrases (doubled vocals) are folded back
+#   default: voice    gendered pitch: the melody moves by octaves into the range of the
+#                     cover voice's kind, from its line below
+#   default: female (or male, neutral, high, deep, two notes such as F3-E5)
+#                     gendered pitch with that range for every voice
+#   default: off      leave every note exactly where it was tracked
+#
+# What kind of voice each DiffSinger voice is (used by "default: voice"):
+#   <voice id>: female | male | neutral | high | deep | two notes such as F3-E5 | vocals | off
+#
+#   female    F3-E5   (a voice without a line here, in the voice mode)
+#   male      G2-A4
+#   neutral   C3-C5   a gender-neutral voice, between the two
+#   high      A3-A5   a very high female voice (soprano)
+#   deep      D2-E4   a very deep male voice (bass)
+#
+# The voice id is the name of the voice's folder (OpenUTAU: Documents\OpenUtau\Singers\<id>,
+# TuneLab Q: %APPDATA%\TuneLabQ\Voices\DiffSinger\<id>).
+default: vocals
+# YourVoice: female
