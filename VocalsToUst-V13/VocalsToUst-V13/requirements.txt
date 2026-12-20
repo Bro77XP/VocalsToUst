@@ -1,0 +1,16 @@
+# What setup.bat installs (besides PyTorch, which it picks for this PC's graphics card).
+# By hand:  pip install torch  (the build for your card, see README)  then  pip install -r requirements.txt
+# torchaudio is not needed and must not be installed.
+openai-whisper
+librosa
+numpy
+scipy
+soundfile
+requests
+beautifulsoup4
+transformers
+cmudict
+yt-dlp
+demucs
+pyyaml
+onnxruntime    # optional: vocal layers (or onnxruntime-directml to run them on a graphics card)
