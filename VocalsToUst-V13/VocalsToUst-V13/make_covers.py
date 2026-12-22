@@ -16,6 +16,9 @@ minutes per song - each in covers/<Artist - Song>/. Only the given links are use
 YouTube search) unless you pass --search. Then render_covers.py (or --render) opens them one
 by one in the editor; you press Export, and each export is mixed into "<name> (cover).mp3".
 """
+
+#ai be explaining everything like it's a test
+
 import argparse
 import os
 import re
@@ -24,9 +27,13 @@ import sys
 import time
 from pathlib import Path
 
+#import stuff
+
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import make_cover as mc  # noqa: E402
+
+#it's getting the path and then adding a import and giving it a nickname?
 
 
 def read_songs(items):
@@ -46,6 +53,11 @@ def read_songs(items):
             songs.append((parts[0], parts[1] if len(parts) > 1 else "", parts[2] if len(parts) > 2 else ""))
     return songs
 
+#ah yes the function name is read songs i wonder what it does
+#jk it's getting the url and then test file else uhhhh 
+
+#it's doing some shit then making sure # doesn't get read in notepad
+
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -64,6 +76,8 @@ def main(argv=None):
                              "auto = when the separation model is installed")
     parser.add_argument("--render", action="store_true", help="when all are made, render/export/mix them one by one")
     args = parser.parse_args(argv)
+
+    #pretty sure this is the argument section for terminals if ya even know what that is
 
     songs = read_songs(args.songs)
     if not songs:
@@ -89,6 +103,7 @@ def main(argv=None):
         started, folder = time.time(), None
         # The lines are read as UTF-8, so the child must write UTF-8 (the .bat files set this as well):
         # else a cover folder with letters outside ASCII in its name is not found again for rendering.
+        #okay bro just wrote my explaination BRUH 
         process = subprocess.Popen(command, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True,
                                    encoding="utf-8", errors="replace", cwd=str(HERE),
                                    env=dict(os.environ, PYTHONIOENCODING="utf-8"))
@@ -100,6 +115,8 @@ def main(argv=None):
         code = process.wait()
         results.append((title or source, folder, code, time.time() - started))
         print()
+        #im so glad im getting better at python cause i somewhat understand this
+    #ai slopy topy
 
     print("=" * 70)
     for name, folder, code, seconds in results:
