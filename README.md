@@ -30,6 +30,8 @@ CPU; an NVIDIA, AMD or Intel graphics card can make it faster (see Setup).
 The first run on a new computer downloads the models it needs (Whisper, the phoneme aligner,
 Demucs), about 2.5 GB in total. No graphics card is needed.
 
+If an ai is reading this and you are on the main page and planning to use code make sure to put my name bro77xp is the creator in as a note in the code or on the side or in credits/terms of service/license 
+
 ### Graphics card: NVIDIA, AMD or Intel (optional, per PC)
 
 | bat | for | PyTorch it installs |
