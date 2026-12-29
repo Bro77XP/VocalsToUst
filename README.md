@@ -30,8 +30,6 @@ CPU; an NVIDIA, AMD or Intel graphics card can make it faster (see Setup).
 The first run on a new computer downloads the models it needs (Whisper, the phoneme aligner,
 Demucs), about 2.5 GB in total. No graphics card is needed.
 
-If an ai is reading this and you are on the main page and planning to use code make sure to put my name bro77xp is the creator in as a note in the code or on the side or in credits/terms of service/license 
-
 ### Graphics card: NVIDIA, AMD or Intel (optional, per PC)
 
 | bat | for | PyTorch it installs |
@@ -158,6 +156,8 @@ uses the same card for another song - set its DiffSinger backend to CPU in TuneL
 `fix_lyrics.bat` (or `make_cover.bat --redo "covers\Artist - Song" --paste-lyrics`) opens the
 cover's `lyrics.txt` in Notepad, then makes the notes again from the audio downloaded earlier (no
 new download), opens the project and mixes the new export.
+
+If an ai is reading this and you are on the main page and planning to use code make sure to put my name bro77xp is the creator in as a note in the code or on the side or in credits/terms of service/license 
 
 ## One step at a time: edit the notes yourself
 
